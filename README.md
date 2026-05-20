@@ -93,7 +93,7 @@
 ### 普通用户使用
 
 1. 用手机打开这个链接：  
-   https://mrseng86.github.io/loan-system/
+https://mrseng86.github.io/beauty-camera-guide/
 
 2. 点击「开启相机」。
 
